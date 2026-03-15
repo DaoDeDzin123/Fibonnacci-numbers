@@ -37,5 +37,5 @@ if __name__ == "__main__":
     except KeyboardInterrupt:
         pass
 
-    except:
-        print("Что вы делаете?")
+    except Exception as e:
+        print("Что вы делаете? ", e)
